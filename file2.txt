@@ -1,3 +1,4 @@
 Preparando clase
-Curso git & git hub desde 0 por Aebsa
+Curso git & git hub desde 0 por Aebsa.
+Todo lo que debes saber de git
 
